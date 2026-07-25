@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://reqres.in",
+  "collectionSlug": "products",
+  "environment": "prod",
+  "comment": "API key is read from the REQRES_API_KEY environment variable only — never stored here."
+}

@@ -1,0 +1,58 @@
+<testsuites id="" name="" tests="23" failures="0" skipped="0" errors="0" time="6.112822">
+<testsuite name="comments.spec.ts" timestamp="2026-07-25T12:20:13.398Z" hostname="" tests="1" failures="0" skipped="0" time="0.619" errors="0">
+<testcase name="Comments - nested route vs query-param route › both endpoints return equivalent, schema-valid comments for postId=1" classname="comments.spec.ts" time="0.619">
+</testcase>
+</testsuite>
+<testsuite name="negative.spec.ts" timestamp="2026-07-25T12:20:13.398Z" hostname="" tests="5" failures="0" skipped="0" time="1.302" errors="0">
+<testcase name="Negative scenarios › GET /posts/999999 -&gt; 404 for a non-existent post id" classname="negative.spec.ts" time="0.13">
+</testcase>
+<testcase name="Negative scenarios › GET /invalid-endpoint -&gt; 404 for an unknown resource" classname="negative.spec.ts" time="0.136">
+</testcase>
+<testcase name="Negative scenarios › GET /posts/abc -&gt; observed lenient behavior for a non-numeric id" classname="negative.spec.ts" time="0.13">
+</testcase>
+<testcase name="Negative scenarios › POST /posts with missing required fields is accepted (faked, lenient) - documented" classname="negative.spec.ts" time="0.536">
+</testcase>
+<testcase name="Negative scenarios › POST /posts with invalid data types is accepted (faked, lenient) - documented" classname="negative.spec.ts" time="0.37">
+</testcase>
+</testsuite>
+<testsuite name="posts.spec.ts" timestamp="2026-07-25T12:20:13.398Z" hostname="" tests="13" failures="0" skipped="0" time="3.254" errors="0">
+<testcase name="Posts - GET /posts (basic availability) › returns 200, an array of 100 posts, each schema-valid" classname="posts.spec.ts" time="0.228">
+</testcase>
+<testcase name="Posts - GET /posts/:id (single post) › returns a single post with the correct shape" classname="posts.spec.ts" time="0.137">
+</testcase>
+<testcase name="Posts - GET /posts?userId= (filter by user) › returns only posts belonging to the requested user" classname="posts.spec.ts" time="0.122">
+</testcase>
+<testcase name="Posts - data-driven ownership checks › post 1 should belong to user 1" classname="posts.spec.ts" time="0.131">
+</testcase>
+<testcase name="Posts - data-driven ownership checks › post 11 should belong to user 2" classname="posts.spec.ts" time="0.135">
+</testcase>
+<testcase name="Posts - data-driven ownership checks › post 21 should belong to user 3" classname="posts.spec.ts" time="0.129">
+</testcase>
+<testcase name="Posts - data-driven ownership checks › post 51 should belong to user 6" classname="posts.spec.ts" time="0.135">
+</testcase>
+<testcase name="Posts - data-driven ownership checks › post 100 should belong to user 10" classname="posts.spec.ts" time="0.125">
+</testcase>
+<testcase name="Posts - POST /posts (create - faked by the API) › creates a post and returns 201 with the echoed payload plus a generated id" classname="posts.spec.ts" time="0.368">
+</testcase>
+<testcase name="Posts - PUT /posts/:id (full update - faked) › updates a post and echoes back the submitted fields" classname="posts.spec.ts" time="0.888">
+</testcase>
+<testcase name="Posts - PATCH /posts/:id (partial update - faked) › updates only the submitted field and retains the rest" classname="posts.spec.ts" time="0.372">
+</testcase>
+<testcase name="Posts - DELETE /posts/:id (faked, not persisted) › returns a successful delete response" classname="posts.spec.ts" time="0.363">
+</testcase>
+<testcase name="Posts - DELETE /posts/:id (faked, not persisted) › does NOT assume GET /posts/1 returns 404 afterward (delete is not persisted)" classname="posts.spec.ts" time="0.121">
+</testcase>
+</testsuite>
+<testsuite name="todos.spec.ts" timestamp="2026-07-25T12:20:13.398Z" hostname="" tests="2" failures="0" skipped="0" time="0.313" errors="0">
+<testcase name="Todos - GET /todos (basic availability) › returns 200, an array of 200 todos, each schema-valid with completed as boolean" classname="todos.spec.ts" time="0.183">
+</testcase>
+<testcase name="Todos - GET /todos/:id (single todo) › returns a single todo with the correct shape and business rules" classname="todos.spec.ts" time="0.13">
+</testcase>
+</testsuite>
+<testsuite name="users.spec.ts" timestamp="2026-07-25T12:20:13.398Z" hostname="" tests="2" failures="0" skipped="0" time="0.239" errors="0">
+<testcase name="Users - GET /users › returns 200 and a non-empty list of schema-valid users" classname="users.spec.ts" time="0.124">
+</testcase>
+<testcase name="Users - GET /users/:id › returns a single schema-valid user, including nested address/company" classname="users.spec.ts" time="0.115">
+</testcase>
+</testsuite>
+</testsuites>

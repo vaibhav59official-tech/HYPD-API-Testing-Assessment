@@ -1,0 +1,21 @@
+{
+  "name": "jsonplaceholder-api-tests",
+  "version": "1.0.0",
+  "description": "Automated API test suite for JSONPlaceholder using Playwright API Testing",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:reqres": "playwright test --project=reqres",
+    "test:headed": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "dotenv": "^17.4.2",
+    "typescript": "^5.5.4"
+  }
+}

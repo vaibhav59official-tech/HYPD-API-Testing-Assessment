@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Todo",
+  "type": "object",
+  "required": ["id", "userId", "title", "completed"],
+  "properties": {
+    "id": { "type": "number" },
+    "userId": { "type": "number" },
+    "title": { "type": "string" },
+    "completed": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}

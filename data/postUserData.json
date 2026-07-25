@@ -1,0 +1,7 @@
+[
+  { "postId": 1, "expectedUserId": 1 },
+  { "postId": 11, "expectedUserId": 2 },
+  { "postId": 21, "expectedUserId": 3 },
+  { "postId": 51, "expectedUserId": 6 },
+  { "postId": 100, "expectedUserId": 10 }
+]
